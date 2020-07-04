@@ -1,4 +1,15 @@
 # Processors
+* [Print](#Print)
+* [Transform](#Transform)
+* [Scan](#Scan)
+* [Glob](#Glob)
+* [Filter](#Filter)
+* [In](#In)
+* [Out](#Out)
+* [Eval](#Eval)
+* [Exec](#Exec)
+* [Sort](#Sort)
+
 
 ## Print
 Prints all input items to the console window. Supports coloured text and outputting items in a tabular format.
