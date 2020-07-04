@@ -1,4 +1,4 @@
-# Format Template
+# Format Templates
 The format template is a very powerful and useful construct within fsu. It's used in many [[processors]] to provide dynamic generation of text, and provides access to both global and item properties. Learn more about properties [[here|properties]].
 
 Fundamentally a format template is a piece of text with placeholders that will be replaced with an actual value (similar to [String interpolation](https://en.wikipedia.org/wiki/String_interpolation))
