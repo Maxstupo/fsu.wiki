@@ -17,7 +17,7 @@
 
 
 ## Print
-Prints all input items to the console window. Supports coloured text and outputting items in a tabular format.
+Prints all input items to the console window. Supports coloured text and outputting items in a tabular format. Input items are passed to the output stream untouched.
 
 **Syntax**: `print [<delimiter>]`<br>
 **Arguments**:
@@ -108,7 +108,7 @@ TBA
 
 ---
 ## In
-Reads all lines from a given file, and appends them to the output stream. Expects UTF8 encoding.
+Reads all lines from a given file, and appends them to the output stream. Expects UTF8 encoding. Input items are passed to the output stream untouched.
 
 **Syntax**: `in <filepath>`<br>
 **Arguments**:
@@ -116,7 +116,7 @@ Reads all lines from a given file, and appends them to the output stream. Expect
 
 ---
 ## Out
-Outputs all input items to a file using UTF8 encoding. Each item will be on a new line.
+Outputs all input items to a file using UTF8 encoding. Each item will be on a new line. Input items are passed to the output stream untouched.
 
 **Syntax**: `out <filepath>`<br>
 **Arguments**:
@@ -129,13 +129,23 @@ TBA
 
 ---
 ## Exec
+Starts an external application, for each input item. Input items are passed to the output stream untouched.
 
-TBA
+**Syntax**: `exec <exe_format_template> [<args_format_template>] [(nowindow|no-window)]`<br>
+**Arguments**:
+  - `<exe_format_template>`: The required format template of the filepath to the executable.
+  - `[<args_format_template>]`: The optional arguments format template, if not specified the item value (`value`) will be used.
+  - `[(nowindow|no-window)]`: An optional flag, indicating not to display the process window. If not specified a window will be shown.
 
 ---
 ## Sort
+Sorts input items based on an item property in ascending or descending order, and outputs a sorted item stream.
 
-TBA
+**Syntax**: `sort [<item_property>] [(asc|desc)]`<br>
+**Arguments**:
+  - `[<item_property>]`: The item property to sort on, if not specified `filesize` is used.
+  - `[(asc|desc)]`: The optional sorting method, ascending or descending, if not specified `asc` is used.
+
 
 ---
 ## Copy
