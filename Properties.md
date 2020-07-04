@@ -1,5 +1,5 @@
 ## Properties
-Properties are named values that can have additional metadata associated with them (e.g. the unit of measurement the property is in). They are primarily used with [[format templates|format template]], there are currently two types of properties.
+Properties are named values that can have additional metadata associated with them (e.g. the unit of measurement the property is in). They are primarily used with [[format templates|format templates]], there are currently two types of properties.
 
 ---
 
