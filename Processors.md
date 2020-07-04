@@ -72,24 +72,55 @@ Scans the file system for files or directories. Expects input items to be direct
   - `scan files`
   - `scan dirs`
   - `scan files top`
+
 ---
 ## Glob
+Filters out all input items that don't match the given globbing pattern. Currently, case-insensitive and doesn't match full path. Powered by the [Glob library](https://github.com/kthompson/glob).
+
+**Syntax**: `glob <pattern>`<br>
+**Arguments**:
+  - `<pattern>`: A required globbing pattern.
+
+**Supported Pattern Expressions**
+| Pattern   | Description                                                                    |
+|-----------|--------------------------------------------------------------------------------|
+| *         | Matches any number of characters including none, excluding directory separator |
+| ?         | Matches a single character                                                     |
+| [abc]     | Matches one character in the brackets                                          |
+| [!abc]    | Matches any character not in the brackets                                      |
+| **        | Match zero or more directories                                                 |
+| {abc,123} | Comma delimited set of literals, matched 'abc' or '123'                        |
+
+**Examples**
+- `*.txt`: Matches all files with the `txt` extension.
+- `*.{png, avi}`: Matches all files with a `png` or `avi` extension.
+- `*[sS]??[eE]??.*`: Matches filename patterns like `A video - S01E03.mp4` 
 
 ---
 ## Filter
 
 ---
 ## In
+Reads all lines from a given file, and appends them to the output stream. Expects UTF8 encoding.
+
+**Syntax**: `in <filepath>`<br>
+**Arguments**:
+  - `<filepath>`: The required filepath. If the filepath doesn't exist, the processor does nothing.
 
 ---
 ## Out
+Outputs all input items to a file using UTF8 encoding. Each item will be on a new line.
 
+**Syntax**: `out <filepath>`<br>
+**Arguments**:
+  - `<filepath>`: The required filepath. The file will be created if it doesn't exist, and if it does it will be overwritten.
 
+---
 ## Eval
 
-
+---
 ## Exec
 
-
+---
 ## Sort
 
