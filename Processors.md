@@ -9,6 +9,11 @@
 * [Eval](#Eval)
 * [Exec](#Exec)
 * [Sort](#Sort)
+* [Copy](#Copy)
+* [Move](#Move)
+* [Rename](#Rename)
+* [Delete](#Delete)
+
 
 
 ## Print
@@ -99,6 +104,8 @@ Filters out all input items that don't match the given globbing pattern. Current
 ---
 ## Filter
 
+TBA
+
 ---
 ## In
 Reads all lines from a given file, and appends them to the output stream. Expects UTF8 encoding.
@@ -121,6 +128,29 @@ Outputs all input items to a file using UTF8 encoding. Each item will be on a ne
 ---
 ## Exec
 
+TBA
+
 ---
 ## Sort
 
+TBA
+
+---
+## Copy
+
+TBA
+
+---
+## Move
+
+TBA
+
+---
+## Rename
+
+TBA
+
+---
+## Delete
+
+TBA
