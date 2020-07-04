@@ -6,7 +6,12 @@ Properties are named values that can have additional metadata associated with th
 ### Item Properties
 Item properties are properties of individual items in the stream. They are unique to each item, and generally require some sort of processing to retrieve them from the item. Some examples of item properties include file size, file hash, video duration, width/height of images or videos.
 
-#### Supported Item Properties
+#### Property Providers
+Item properties are provided using providers. Currently there are two property providers in fsu. The basic property provider provides simple information about files, and the extended file property provider provides windows specific property details about the file using [Win32 props](https://docs.microsoft.com/en-us/windows/win32/properties/props).
+
+Below is a list of all supported properties from all providers.
+
+**Supported Item Properties**
 - `name`: The filename without extension.
 - `extension`, `ext`: The file extension.
 - `filename`: The filename (`name`+`extension`).
@@ -32,4 +37,4 @@ Item properties are properties of individual items in the stream. They are uniqu
 ### Global Properties
 Global properties are persistent during the entire duration of the pipeline process execution. Meaning a global property created during the first processor can still be accessed by the last processor, and aren't depended on the individual items.
 
-Global properties are useful when working with aggregate processors like min, max, avg as they provide a means of accessing the single result from these processors within any other processor. 
+Global properties are useful when working with aggregate processors like min, max, avg as they provide a means of accessing the single result from these processors within any other processor further down the line. 
