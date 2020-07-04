@@ -62,7 +62,7 @@ Transforms each item in the stream into another format, using a [[format templat
 
 **Syntax**: `transform <format_template>`<br>
 **Arguments**:
-  - `<format_template>`: A required format template string.
+  - `<format_template>`: A required [[format template|format templates]] string.
 
 ---
 ## Scan
@@ -133,8 +133,8 @@ Starts an external application, for each input item. Input items are passed to t
 
 **Syntax**: `exec <exe_format_template> [<args_format_template>] [(nowindow|no-window)]`<br>
 **Arguments**:
-  - `<exe_format_template>`: The required format template of the filepath to the executable.
-  - `[<args_format_template>]`: The optional arguments format template, if not specified the item value (`value`) will be used.
+  - `<exe_format_template>`: The required [[format template|format templates]] of the filepath to the executable.
+  - `[<args_format_template>]`: The optional arguments [[format template|format templates]], if not specified the item value (`value`) will be used.
   - `[(nowindow|no-window)]`: An optional flag, indicating not to display the process window. If not specified a window will be shown.
 
 ---
