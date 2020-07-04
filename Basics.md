@@ -1,4 +1,4 @@
-### Basics
+# Basics
 
 The basic concept of fsu is that you have a list of text called items, commonly these items are file paths but could be anything.
 
@@ -10,3 +10,21 @@ View the [[processors]] section for more information about available processors 
 
 
 [[Properties]] are essentially metadata about these items, they can be anything but as fsu is a utility for the file system, they are commonly file related. They allow us to dynamically change how the [[processors]] function depending on the item in question.
+
+## Language
+fsu uses a simple interpreted language to provide ad hoc search capabilities.
+
+Since fsu is inherently chainable [see above](#Basics) the basic syntax of the language is very simple.
+If you specify a single piece of text, comma separated text, or a processor it needs to be followed by a pipe keyword (`>>`) unless it's the last item in the processor chain.
+
+`<text/processor> >> ...`
+
+**Examples**
+
+`"C:\Pictures" >> scan files >> print`
+
+`"C:\Videos", "C:\Images" >> scan files >> print`
+
+`C:\Videos, C:\Images >> scan files >> print`
+
+Specifying text (both quoted and unquoted) like in the above examples, adds those items into the item stream.
