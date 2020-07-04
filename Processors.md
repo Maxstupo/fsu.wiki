@@ -14,9 +14,9 @@
 ## Print
 Prints all input items to the console window. Supports coloured text and outputting items in a tabular format.
 
-**Syntax**: `print [delimiter]`<br>
+**Syntax**: `print [<delimiter>]`<br>
 **Arguments**:
-  - `[delimiter]`: An optional character indicating the delimiter for creating the columns. Excluding this argument will cause the items to be   printed out normally.
+  - `[<delimiter>]`: An optional character indicating the delimiter for creating the columns. Excluding this argument will cause the items to be   printed out normally.
 
 ### Tabular Output
 Specifying a delimiter argument will cause the print processor to output the items in a tabular format, splitting each item into columns based on the provided delimiter. Columns will be auto-generated based off the first item in the stream.
@@ -53,7 +53,7 @@ The codes are based off the [System.ConsoleColor](https://docs.microsoft.com/en-
 
 ---
 ## Transform
-Transforms each item in the stream into another format, using a [[format template]]. Using these also grants access to item and global properties, view the [[properties]] page for more information.
+Transforms each item in the stream into another format, using a [[format template]].
 
 **Syntax**: `transform <format_template>`<br>
 **Arguments**:
@@ -61,7 +61,17 @@ Transforms each item in the stream into another format, using a [[format templat
 
 ---
 ## Scan
+Scans the file system for files or directories. Expects input items to be directory file paths. If an input item doesn't exist as a directory it will be ignored. Outputs all discovered files or directories as absolute file paths.
 
+**Syntax**: `scan (files|dir|dirs|directories) [(top)]`<br>
+**Arguments**:
+  - `(files|dir|dirs|directories)`: A required constant, indicating the mode of operation. Scanning files or directories?.
+  - `[(top)]`: A optional constant to only scan the top level directory.
+
+**Examples**:
+  - `scan files`
+  - `scan dirs`
+  - `scan files top`
 ---
 ## Glob
 
