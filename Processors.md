@@ -58,7 +58,7 @@ The codes are based off the [System.ConsoleColor](https://docs.microsoft.com/en-
 
 ---
 ## Transform
-Transforms each item in the stream into another format, using a [[format template]].
+Transforms each item in the stream into another format, using a [[format template|format templates]].
 
 **Syntax**: `transform <format_template>`<br>
 **Arguments**:
