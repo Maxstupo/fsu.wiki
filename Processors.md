@@ -1,29 +1,74 @@
-### Print
+# Processors
+
+## Print
+Prints all input items to the console window. Supports coloured text and outputting items in a tabular format.
+
+**Syntax**: `print [delimiter]`<br>
+**Arguments**:
+  - `[delimiter]`: An optional character indicating the delimiter for creating the columns. Excluding this argument will cause the items to be   printed out normally.
+
+### Tabular Output
+Specifying a delimiter argument will cause the print processor to output the items in a tabular format, splitting each item into columns based on the provided delimiter. Columns will be auto-generated based off the first item in the stream.
+
+### Colouring
+Colouring can be achieved using the in-text `&<b><f>;` pattern. `<b>` is the background colour, and `<f>` is the foreground colour, both represented as a hex digit.
+
+Colour codes use a stacking system, allowing colour codes to be added and removed at ease. Replace the hex digit with a `^` symbol to remove the previously added background or foreground colour.
+
+Using a hyphen (`-`) in-place of the hex digit or `^` symbol, allows that background/foreground colour to be skipped. This is useful for only setting one colour.  
+E.g. `"&-a;Hello&-^; World"` - This example will set `Hello` to have green text, after which it will revert to the previous foreground colour.
+
+#### Codes
+The codes are based off the [System.ConsoleColor](https://docs.microsoft.com/en-us/dotnet/api/system.consolecolor?view=netframework-4.7.2) enum.
+
+| Code | Colour      | 
+|------|-------------|
+| 0    | Black       |         
+| 1    | DarkBlue    |         
+| 2    | DarkGreen   |         
+| 3    | DarkCyan    |         
+| 4    | DarkRed     |         
+| 5    | DarkMagenta |         
+| 6    | DarkYellow  |       
+| 7    | Gray        |       
+| 8    | DarkGray    |     
+| 9    | Blue        |     
+| a    | Green       |  
+| b    | Cyan        |
+| c    | Red         |
+| d    | Magenta     |
+| e    | Yellow      |
+| f    | White       |
+
+---
+## Transform
+Transforms each item in the stream into another format, using a [[format template]]. Using these also grants access to item and global properties, view the [[properties]] page for more information.
+
+**Syntax**: `transform <format_template>`<br>
+**Arguments**:
+  - `<format_template>`: A required format template string.
+
+---
+## Scan
+
+---
+## Glob
+
+---
+## Filter
+
+---
+## In
+
+---
+## Out
 
 
-### Transform
+## Eval
 
 
-### Scan
+## Exec
 
 
-### Glob
-
-
-### Filter
-
-
-### In
-
-
-### Out
-
-
-### Eval
-
-
-### Exec
-
-
-### Sort
+## Sort
 
