@@ -127,8 +127,12 @@ Outputs all input items to a file using UTF8 encoding. Each item will be on a ne
 
 ---
 ## Eval
+Evaluates the input items with the fsu interpreter. Combine with a [[in|processors#in]] processor to evaluate a text file. 
 
-TBA
+**Syntax**: `eval [(join|seq)] [(append|replace)]`<br>
+**Arguments**:
+  - `[(join|seq)]`: Indicates if the processor should join all input items into a single item before evaluating. (Default: seq)
+  - `[(append|replace)]`: Indicates if the evaluated items should be merged with the processors input items, or if they should replace them for the processors output. (Default: replace)
 
 ---
 ## Exec
