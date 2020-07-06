@@ -32,7 +32,7 @@ Use a colon followed by a format abbreviation after the property name.
 TBA - [[UnitsNet|https://github.com/angularsen/UnitsNet]]
 
 #### Decimal Places
-You can specify the number of decimal places for placeholders of numeric properties. Depending on if the property has a unit conversion abbreviation the syntax slightly changes. View the below examples to get an idea.
+You can specify the number of decimal places for numeric properties. Depending on if the property has a unit conversion abbreviation the syntax slightly changes. View the below examples to get an idea.
 
 **Examples**
 * `The filesize is @{size:2}`
