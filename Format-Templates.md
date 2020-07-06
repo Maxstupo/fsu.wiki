@@ -16,7 +16,7 @@ The question mark symbol can be a `@` symbol indicating an item property, or a `
 
 * `The filename is @{filename}`
 * `The filesize is @{size}`
-* `The average duration is ${avg_duration)`
+* `The average duration is ${avg_duration}`
 
 #### Unit Conversion
 Additionally, a format specifier can be used with a placeholder to convert one format to another, only select property types support this feature. View the [[supported properties list|Properties#property-providers]] to see if a property supports unit conversion.
