@@ -1,5 +1,5 @@
 ## Properties
-Properties are named values that can have additional metadata associated with them (e.g. the unit of measurement the property is in). They are primarily used with [[format templates|format templates]], there are currently two types of properties.
+Properties are named values that can have additional metadata associated with them (e.g. the unit of measurement the property is in). They are heavily used with [[format templates|format templates]], there are currently two types of properties.
 
 ---
 
@@ -7,7 +7,7 @@ Properties are named values that can have additional metadata associated with th
 Item properties are properties of individual items in the stream. They are unique to each item, and generally require some sort of processing to retrieve them from the item. Some examples of item properties include file size, file hash, video duration, width/height of images or videos.
 
 #### Property Providers
-Item properties are provided using providers. Currently there are two property providers in fsu. The basic property provider provides simple information about files, and the extended file property provider provides windows specific property details about the file using [Win32 props](https://docs.microsoft.com/en-us/windows/win32/properties/props).
+Item properties are provided using providers. Currently, there are two property providers in fsu. The basic property provider provides simple information about files, and the extended file property provider provides windows specific property details about the file using [Win32 props](https://docs.microsoft.com/en-us/windows/win32/properties/props).
 
 Below is a list of all supported properties from all providers.
 
