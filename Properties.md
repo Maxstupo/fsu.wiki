@@ -35,6 +35,6 @@ Below is a list of all supported properties from all providers.
 - `pagecount`: The page count of the file.
 
 ### Global Properties
-Global properties are persistent during the entire duration of the pipeline process execution. Meaning a global property created during the first processor can still be accessed by the last processor, and aren't depended on the individual items.
+Global properties are persistent during the entire duration of the pipeline process execution. Meaning a global property created during the first processor can still be accessed by the last processor, and aren't dependent on the individual items.
 
-Global properties are useful when working with aggregate processors like min, max, avg as they provide a means of accessing the single result from these processors within any other processor further down the line. 
+Global properties are useful when working with aggregate processors like [[min|processors#min]], [[max|processors#max]], [[avg|processors#avg]] as they provide a means of accessing the single result from these processors within any other processor further down the line. 
