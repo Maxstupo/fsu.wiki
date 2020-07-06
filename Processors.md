@@ -13,6 +13,9 @@
 * [Move](#Move)
 * [Rename](#Rename)
 * [Delete](#Delete)
+* [Min](#Min)
+* [Max](#Max)
+* [Avg](#Avg)
 
 
 
@@ -169,15 +172,27 @@ TBA
 
 ---
 ## Min
+Finds the minimum value for all input items based on a numeric item property, then sets a [[global property|properties#global-properties]] with the result. If a global property name isn't provided the following naming scheme is used: `min_<aggregationPropertyName>`
 
-TBA
+**Syntax**: `min <aggregationPropertyName> [<globalPropertyName>]`<br>
+**Arguments**:
+  - `<aggregationPropertyName>`: The required numeric item property name that will be used for the aggregation.
+  - `[<globalPropertyName>]`: The optional name of the global property that will created with the result of this processor.
 
 ---
 ## Max
+Finds the maximum value for all input items based on a numeric item property, then sets a [[global property|properties#global-properties]] with the result. If a global property name isn't provided the following naming scheme is used: `max_<aggregationPropertyName>`
 
-TBA
+**Syntax**: `max <aggregationPropertyName> [<globalPropertyName>]`<br>
+**Arguments**:
+  - `<aggregationPropertyName>`: The required numeric item property name that will be used for the aggregation.
+  - `[<globalPropertyName>]`: The optional name of the global property that will created with the result of this processor.
 
 ---
 ## Avg
+Averages all input items based on a numeric item property, then sets a [[global property|properties#global-properties]] with the result. If a global property name isn't provided the following naming scheme is used: `avg_<aggregationPropertyName>`
 
-TBA
+**Syntax**: `avg <aggregationPropertyName> [<globalPropertyName>]`<br>
+**Arguments**:
+  - `<aggregationPropertyName>`: The required numeric item property name that will be used for the aggregation.
+  - `[<globalPropertyName>]`: The optional name of the global property that will created with the result of this processor.
