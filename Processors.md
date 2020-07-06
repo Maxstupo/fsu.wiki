@@ -166,3 +166,18 @@ TBA
 ## Delete
 
 TBA
+
+---
+## Min
+
+TBA
+
+---
+## Max
+
+TBA
+
+---
+## Avg
+
+TBA
