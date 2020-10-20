@@ -34,7 +34,17 @@ TBA - [[UnitsNet|https://github.com/angularsen/UnitsNet]]
 #### Decimal Places
 You can specify the number of decimal places for numeric properties. Depending on if the property has a unit conversion abbreviation the syntax slightly changes. View the below examples to get an idea.
 
+Using a negative number, whole numbers won't be displayed with the fractional part (eg. 2.00 will be displayed as 2, instead of 2.00)
+
 **Examples**
 * `The filesize is @{size:2}`
 * `The filesize is @{size:GB,4}`
 * `The filesize is @{size:8,TB}`
+
+
+#### Leading Zeros
+You can specify the number of leading zeros for numeric properties. Place the number before the property name.
+
+**Examples**
+* `The index is: @{2:index}`
+* `The index is @{3:index}`
