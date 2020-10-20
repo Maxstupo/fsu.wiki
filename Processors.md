@@ -16,7 +16,7 @@
 * [Min](#Min)
 * [Max](#Max)
 * [Avg](#Avg)
-
+* [Extract](#Extract)
 
 
 ## Print
@@ -200,3 +200,27 @@ Averages all input items based on a numeric item property, then sets a [[global 
 **Arguments**:
   - `<aggregationPropertyName>`: The required numeric item property name that will be used for the aggregation.
   - `[<globalPropertyName>]`: The optional name of the global property that will created with the result of this processor.
+
+---
+## Extract
+Extracts content from each input item, and sets item property with the extracted value(s). Regular expressions are used for the extraction process, capture groups are supported by a index number at the end of the item property name.
+
+**Syntax**: `extract <regex> as <item_property> [(numeric)]`<br>
+**Syntax**: `extract <regex> from <src_item_property> as <item_property> [(numeric)]`<br>
+**Arguments**:
+- `<regex>`: The required regex for extracting content, supports capture groups.
+- `<item_property>`: The required item property, in the format `@{...}` that will be used to contain the extracted results. Capture groups can be accessed using an index number on the end of this item property name e.g. `@{ep} => @{ep0}, @{ep1}, etc`.
+- `<src_item_property>`: The item property that the extractor will use as the source for extraction. (Defaults: value)
+- `[(numeric)]`: The optional constant, if specified will enable casting into numbers (if text can be parsed as a number) allowing for format template rounding and padding.
+
+
+**Example**:
+
+`File S01E01.mp4`
+`File S01E02.mp4`
+`File S01E03.mp4`
+`File S01E04.mp4`
+
+`extract "S(\d\d)E(\d\d)" from @{name} as @{ep} numeric`
+
+Using the item property `@{ep1}` will get the episode number.
