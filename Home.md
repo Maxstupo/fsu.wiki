@@ -7,3 +7,5 @@ Welcome to the fsu wiki!
 * [[Format Templates]]
 
 * [[Processors]]
+
+* [[Shell Commands]]
