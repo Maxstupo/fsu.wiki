@@ -1,5 +1,3 @@
-# Basics
-
 The basic concept of fsu is that you have a list of text called items, commonly these items are file paths but could be anything.
 
 The items are given to a processor, which provides us with another list of items, this new list could have been changed, items could have been added, removed, or deleted. Additionally there might be no changes instead the items were read and passed through.
