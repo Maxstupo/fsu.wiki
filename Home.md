@@ -1,5 +1,9 @@
-Welcome to the fsu wiki! Below is the recommended reading for starting out with fsu.
+### Welcome to the fsu wiki!
 
+***
+
+
+Getting Started - Recommended Reading
 * [[Basics]]
 
 * [[Properties]]
