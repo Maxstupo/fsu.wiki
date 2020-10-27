@@ -1,4 +1,4 @@
-Welcome to the fsu wiki!
+Welcome to the fsu wiki! Below is the recommended reading for starting out with fsu.
 
 * [[Basics]]
 
