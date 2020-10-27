@@ -1,5 +1,5 @@
 ## Open
-Opens a result with the default application. Uses the index number from the print processor.
+Opens a result with the default application. Uses the index number from the print processor. Item must be a valid filepath and exist.
 
 Usage: `!open 32`
 
