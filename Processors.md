@@ -1,23 +1,33 @@
 # Processors
-* [Print](#Print)
-* [Transform](#Transform)
-* [Scan](#Scan)
-* [Glob](#Glob)
-* [Filter](#Filter)
-* [In](#In)
-* [Out](#Out)
-* [Eval](#Eval)
-* [Exec](#Exec)
-* [Sort](#Sort)
-* [Copy](#Copy)
-* [Move](#Move)
-* [Rename](#Rename)
-* [Delete](#Delete)
-* [Min](#Min)
-* [Max](#Max)
-* [Avg](#Avg)
-* [Extract](#Extract)
 
+**IO**
+  * [Print](#Print)
+  * [Transform](#Transform)
+  * [Extract](#Extract)
+
+**Filtering / Sorting**
+  * [Glob](#Glob)
+  * [Filter](#Filter)
+  * [Sort](#Sort)
+
+**File Operations** 
+  * [Scan](#Scan)
+  * [In](#In)
+  * [Out](#Out)
+  * [Copy](#Copy)
+  * [Move](#Move)
+  * [Rename](#Rename)
+  * [Delete](#Delete)
+ 
+**Aggregating**
+  * [Min](#Min)
+  * [Max](#Max)
+  * [Avg](#Avg)
+  * [Sum](#Sum)
+
+**Special / Misc**
+  * [Eval](#Eval)
+  * [Exec](#Exec)
 
 ## Print
 Prints all input items to the console window. Supports coloured text and outputting items in a tabular format. Input items are passed to the output stream untouched.
@@ -197,6 +207,16 @@ Finds the maximum value for all input items based on a numeric item property, th
 Averages all input items based on a numeric item property, then sets a [[global property|properties#global-properties]] with the result. If a global property name isn't provided the following naming scheme is used: `avg_<aggregationPropertyName>`
 
 **Syntax**: `avg <aggregationPropertyName> [<globalPropertyName>]`<br>
+**Arguments**:
+  - `<aggregationPropertyName>`: The required numeric item property name that will be used for the aggregation.
+  - `[<globalPropertyName>]`: The optional name of the global property that will created with the result of this processor.
+
+
+---
+## Sum
+Sums all input items based on a numeric item property, then sets a [[global property|properties#global-properties]] with the result. If a global property name isn't provided the following naming scheme is used: `sum_<aggregationPropertyName>`
+
+**Syntax**: `sum <aggregationPropertyName> [<globalPropertyName>]`<br>
 **Arguments**:
   - `<aggregationPropertyName>`: The required numeric item property name that will be used for the aggregation.
   - `[<globalPropertyName>]`: The optional name of the global property that will created with the result of this processor.
