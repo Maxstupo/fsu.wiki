@@ -16,17 +16,17 @@ Below is a list of all supported properties from all providers.
 - `filename`: The filename (`name`+`extension`).
 - `directory`, `dir`: The directory path of the file.
 - `value`, `path`, `filepath`: The raw item value (often the absolute filepath). 
-- `initialvalue`, `ivalue`, `initialpath`, `ipath`, `initialfilepath`, `ifilepath`: The initial raw item value (readonly).
+- `initialvalue`, `ivalue`, `initialpath`, `ipath`, `initialfilepath`, `ifilepath`: The initial raw item value (read only).
 - `origin`: Set by the scan processor, indicating the input scan directory.
 - `relpath`: The relative filepath, based on the `origin`.
-- `size`, `filesize`: The filesize in bytes (supports unit conversion).
+- `size`, `filesize`: The file size in bytes (supports unit conversion).
 - `mime`: The mime type of the file (View [MimeTypesMap](https://github.com/hey-red/MimeTypesMap) for supported mime types).
 - `md5`:  The MD5 hash of the file. 
 - `sha256`: The SHA256 hash of the file.  
 - `sha1`: The SHA1 hash of the file.
 - `width`: The width of an image or video file in pixels.
 - `height`: The height of an image or video file in pixels.
-- `framerate`: The framerate of a video file in FPS.
+- `framerate`: The frame rate of a video file in FPS.
 - `duration`: The media duration, in milliseconds (supports unit conversion).
 - `totalbitrate`: The total data rate in bits per second for all video and audio streams.
 - `bitdepth`: The number of bits used in each pixel of the image (Typically 8, 16, 24, or 32)
