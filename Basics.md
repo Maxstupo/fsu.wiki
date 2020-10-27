@@ -9,6 +9,13 @@ View the [[processors]] section for more information about available processors 
 
 [[Properties]] are essentially metadata about these items, they can be anything but as fsu is a utility for the file system, they are commonly file related. They allow us to dynamically change how the [[processors]] function depending on the item in question.
 
+#### Note: File System Manipulation
+fsu is designed with the `measure twice, cut once` philosophy.
+
+The fsu shell will **always** start in simulation mode. This means any processors that can change the file system (e.g. rename, copy, move, delete) or potentially damage the system (e.g. exec) will run in simulation mode - giving you feedback via the console, without actually executing the action.
+
+You can ensure simulation mode is active by using the shell command: `!simulate true`
+
 ## Language
 fsu uses a simple interpreted language to provide ad hoc search capabilities.
 
