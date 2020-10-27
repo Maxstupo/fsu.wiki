@@ -1,3 +1,13 @@
+Shell commands are commands specific to the fsu application and aren't parsed by the fsu interpreter. All shell commands start with an exclamation mark `!`. These commands are usable within [script files](https://github.com/Maxstupo/fsu/wiki/Scripts).
+
+When getting started, try the command `!help`.
+
+## Help
+Displays available shell commands. Use `?` after a shell command to get detailed help about that command (e.g. `!open ?`).
+
+Aliases: `?`<br>
+Usage: `!help`
+
 ## Open
 Opens a result with the default application. Uses the index number from the print processor. Item must be a valid filepath and exist.
 
