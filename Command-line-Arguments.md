@@ -4,7 +4,8 @@
 
   -f, --file                The file to evaluate at startup.
 
-  --fallback-items          Processor stream input items to use when nothing is initially provided. Defaults to current directory.
+  --fallback-items          Processor stream input items to use when nothing is initially provided. 
+                            Defaults to current directory.
 
   --help                    Display this help screen.
 
