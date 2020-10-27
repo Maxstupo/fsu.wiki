@@ -18,6 +18,7 @@
   * [Move](#Move)
   * [Rename](#Rename)
   * [Delete](#Delete)
+  * [MkDir](#MkDir)
  
 **Aggregating**
   * [Min](#Min)
@@ -193,6 +194,14 @@ TBA
 ## Delete
 
 TBA
+
+---
+## MkDir
+Creates directories for each input item using a format template for the directory path. Nested directories are created if needed.
+
+**Syntax**: `mkdir [<format_template>]`<br>
+**Arguments**:
+  - `[<format_template>]`: The optional format template, used for the creation of each directory based on the input items. If not specified the item value will be used (`@{value}`).
 
 ---
 ## Min
