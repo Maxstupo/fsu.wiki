@@ -28,6 +28,7 @@
 **Special / Misc**
   * [Eval](#Eval)
   * [Exec](#Exec)
+  * [Index](#Index)
 
 ## Print
 Prints all input items to the console window. Supports coloured text and outputting items in a tabular format. Input items are passed to the output stream untouched.
@@ -163,6 +164,15 @@ Sorts input items based on an item property in ascending or descending order, an
   - `[<item_property>]`: The item property to sort on, if not specified `filesize` is used.
   - `[(asc|desc)]`: The optional sorting method, ascending or descending, if not specified `asc` is used.
 
+---
+## Index
+Indexes the provided input items with a incrementing integer and sets an item property named `index` with that index value. Safe to call multiple times within the same pipeline chain, previous index properties will be overwritten.
+
+**Syntax**: `index`<br>
+**Arguments**: none
+
+**Examples**
+- `scan files >> index >> transform "@{index} - @{name}" >> print`
 
 ---
 ## Copy
