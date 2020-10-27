@@ -26,7 +26,7 @@ Aliases: `q`, `quit`, `stop`<br>
 Usage: `!exit`
 
 ## Simulate
-Determines if fsu is simulating destructive processors. If enabled processors like `MkDir`, `Rename`, or `Copy` will only output to the shell window without changing the file system.
+Determines if fsu is simulating destructive processors. If enabled processors like [MkDir](https://github.com/Maxstupo/fsu/wiki/Processors#MkDir), [Rename](https://github.com/Maxstupo/fsu/wiki/Processors#Rename), or [Copy](https://github.com/Maxstupo/fsu/wiki/Processors#Copy) will only output to the shell window without changing the file system.
 
 Aliases: `sim`<br>
 Usage: `!simulate [value]`
